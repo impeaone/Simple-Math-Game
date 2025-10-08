@@ -1,0 +1,38 @@
+* {
+    font-family: 'Roboto', 'sans-serif';
+    box-sizing: border-box;
+}
+
+.container {
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#input {
+    width: 300px;
+    height: 35px;
+    padding-left: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    margin-bottom: 10px;
+}
+#submit {
+    padding: 10px 17px;
+    color: white;
+    border: 2px solid #32cd32;
+    background-color: #00cc00;
+    border-radius: 8px;
+}
+#reset {
+    padding: 10px 5px;
+    color: white;
+    border: 2px solid #32cd32;
+    background-color: #00cc00;
+    border-radius: 8px;
+}
+
+#submit:hover {
+    border: 2px solid #27a327;
+}
